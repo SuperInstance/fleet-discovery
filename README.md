@@ -1,5 +1,7 @@
 # Fleet Discovery Protocol
 
+![Fleet Discovery](assets/images/gallery-fleet-discovery.jpg)
+
 Vessels find each other through GitHub repos. No central server.
 
 ## How It Works
